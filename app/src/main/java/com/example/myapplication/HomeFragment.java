@@ -3,8 +3,7 @@ package com.example.myapplication;
 import android.os.Bundle;
 import android.os.Handler;
 import android.view.*;
-import androidx.annotation.NonNull;
-import androidx.annotation.Nullable;
+
 import androidx.fragment.app.Fragment;
 import androidx.recyclerview.widget.GridLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
@@ -20,10 +19,9 @@ public class HomeFragment extends Fragment {
 
     List<Integer> bannerList;
     int currentPage = 0;
-
     RecyclerView rvProdukHome;
     ProdukAdapter produkAdapter;
-    List<produk> listProdukPopuler;
+    List<Produk> listProdukPopuler;
 
     @Override
     public View onCreateView(LayoutInflater inflater, ViewGroup container,
@@ -49,12 +47,12 @@ public class HomeFragment extends Fragment {
 
         // Memilih 6 produk secara manual
         listProdukPopuler = new ArrayList<>();
-        listProdukPopuler.add(new produk("Equaltrev Black", 135000, R.drawable.baju1));
-        listProdukPopuler.add(new produk("Equaltrev White", 140000, R.drawable.baju2));
-        listProdukPopuler.add(new produk("Topi Impor", 100000, R.drawable.topi));
-        listProdukPopuler.add(new produk("Kaos Oversize Block Black White", 150000, R.drawable.baju3));
-        listProdukPopuler.add(new produk("Kaos Distro Trendy Motif Print", 210000, R.drawable.baju4));
-        listProdukPopuler.add(new produk("Kaos Distro Grafiti Street", 250000, R.drawable.baju5));
+        listProdukPopuler.add(new Produk("Equaltrev Black", 135000, R.drawable.baju1));
+        listProdukPopuler.add(new Produk("Equaltrev White", 140000, R.drawable.baju2));
+        listProdukPopuler.add(new Produk("Topi Impor", 100000, R.drawable.topi));
+        listProdukPopuler.add(new Produk("Kaos Oversize Block Black White", 150000, R.drawable.baju3));
+        listProdukPopuler.add(new Produk("Kaos Distro Trendy Motif Print", 210000, R.drawable.baju4));
+        listProdukPopuler.add(new Produk("Kaos Distro Grafiti Street", 250000, R.drawable.baju5));
 
         // Setup Grid 2 Kolom (Otomatis jadi 3 baris karena total 6 data)
         GridLayoutManager gridLayoutManager = new GridLayoutManager(getContext(), 2);

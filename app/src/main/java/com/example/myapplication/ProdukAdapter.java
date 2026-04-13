@@ -12,9 +12,9 @@ import java.util.List;
 
 public class ProdukAdapter extends RecyclerView.Adapter<ProdukAdapter.ViewHolder> {
 
-    List<produk> list;
+    List<Produk> list;
 
-    public ProdukAdapter(List<produk> list) {
+    public ProdukAdapter(List<Produk> list) {
         this.list = list;
     }
 
@@ -42,7 +42,7 @@ public class ProdukAdapter extends RecyclerView.Adapter<ProdukAdapter.ViewHolder
 
     @Override
     public void onBindViewHolder(ViewHolder holder, int position) {
-        produk produk = list.get(position);
+        Produk produk = list.get(position);
 
         holder.tvNama.setText(produk.getNama());
         holder.tvHarga.setText("Rp " + produk.getHarga());

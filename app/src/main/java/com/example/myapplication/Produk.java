@@ -1,11 +1,15 @@
 package com.example.myapplication;
 
-public class produk {
+public class Produk {
+
+//    Atribut
     private String nama;
     private int harga;
     private int gambar;
 
-    public produk(String nama, int harga, int gambar) {
+
+//    Constructor
+    public Produk(String nama, int harga, int gambar) {
         this.nama = nama;
         this.harga = harga;
         this.gambar = gambar;
